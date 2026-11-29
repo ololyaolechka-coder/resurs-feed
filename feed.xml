@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-11-28 07:08">
+<yml_catalog date="2026-11-29 07:09">
   <shop>
     <name>РЕСУРС</name>
     <company>РЕСУРС</company>
@@ -58,7 +58,7 @@
         <name>Серьги с полой сферой</name>
         <vendor>РЕСУРС</vendor>
         <url>https://resursstore.com/tproduct/851148162-842479617733-sergi-s-poloi-sferoi</url>
-        <price>5310</price>
+        <price>4100</price>
         <oldprice>5900</oldprice>
         <currencyId>RUB</currencyId>
         <categoryId>2</categoryId>
@@ -2872,7 +2872,7 @@
         <name>Длинная цепь с жемчужными вставками</name>
         <vendor>РЕСУРС</vendor>
         <url>https://resursstore.com/catalog/chains/tproduct/851150237-251751700452-dlinnaya-tsep-s-zhemchuzhnimi-vstavkami</url>
-        <price>8640</price>
+        <price>6950</price>
         <oldprice>13900</oldprice>
         <currencyId>RUB</currencyId>
         <categoryId>4</categoryId>
