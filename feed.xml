@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-16 02:07">
+<yml_catalog date="2026-12-16 17:24">
   <shop>
     <name>РЕСУРС</name>
     <company>РЕСУРС</company>
@@ -728,11 +728,11 @@
         <oldprice>4600</oldprice>
         <currencyId>RUB</currencyId>
         <categoryId>2</categoryId>
-        <picture>https://static.tildacdn.com/stor3630-6263-4238-a165-636366336331/72256478.jpg</picture>
+        <picture>https://static.tildacdn.com/stor3037-3431-4661-b033-306539303831/f1fc1184a0902228468dda7aa17a0141.jpg</picture>
         <picture>https://static.tildacdn.com/stor3030-3934-4530-b866-363939393364/72372099.png</picture>
+        <picture>https://static.tildacdn.com/stor6232-3066-4664-a437-616132363238/e578282b1afdc972eea66f1d55e94e68.jpg</picture>
         <picture>https://static.tildacdn.com/stor3663-3061-4337-b561-373334636330/38170216.png</picture>
-        <picture>https://static.tildacdn.com/stor6666-3362-4334-b938-343162316665/38281621.jpg</picture>
-        <picture>https://static.tildacdn.com/stor6462-6366-4433-a438-323139323032/74152020.jpg</picture>
+        <picture>https://static.tildacdn.com/stor6565-3133-4737-b634-353565653064/9720f3cac6580c2f0b79b0cfa0770228.jpg</picture>
         <description>Украшения для тех, кто выбирает свободу быть собой</description>
         <collectionId>earrings</collectionId>
       </offer>
@@ -2686,7 +2686,7 @@
         <oldprice>3300</oldprice>
         <currencyId>RUB</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://static.tildacdn.com/stor6236-3666-4663-a631-366662643936/a41aee1efab9abcf62ff7bb9206524cf.jpg</picture>
+        <picture>https://static.tildacdn.com/stor3763-6339-4162-a531-383430623232/e31cdbed39bfe42d248a47834bdc4dee.jpg</picture>
         <picture>https://static.tildacdn.com/stor6131-6135-4131-b532-346430353564/8953ce14863990af92a774592a88548b.jpg</picture>
         <picture>https://static.tildacdn.com/stor6265-6236-4133-a164-643461316432/72577541.jpg</picture>
         <picture>https://static.tildacdn.com/stor3636-3837-4563-b431-663439633338/18ad075dc3b75b4b3f40340d4707b7db.jpg</picture>
@@ -4462,6 +4462,7 @@
         <currencyId>RUB</currencyId>
         <categoryId>8</categoryId>
         <picture>https://static.tildacdn.com/stor3662-3365-4233-a439-366661623231/c237ae820581496991ba8193090dd2c7.jpg</picture>
+        <picture>https://static.tildacdn.com/stor6633-3230-4634-a162-333437383939/6a8788042c8f8806def0bc06d1af947a.jpg</picture>
         <picture>https://static.tildacdn.com/stor3263-6537-4631-b432-633362396338/43031834.jpg</picture>
         <description>Украшения для тех, кто выбирает свободу быть собой</description>
         <collectionId>anklets</collectionId>
