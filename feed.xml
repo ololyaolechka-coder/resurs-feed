@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-19 12:14">
+<yml_catalog date="2026-12-24 13:24">
   <shop>
     <name>РЕСУРС</name>
     <company>РЕСУРС</company>
@@ -842,6 +842,19 @@
         <picture>https://static.tildacdn.com/stor3630-3831-4962-a431-633331373663/29558578.jpg</picture>
         <picture>https://static.tildacdn.com/stor3730-6333-4765-b761-306337663531/76687100.jpg</picture>
         <picture>https://static.tildacdn.com/stor3865-3432-4238-a636-633830636332/61567647.jpg</picture>
+        <description>Украшения для тех, кто выбирает свободу быть собой</description>
+        <collectionId>earrings</collectionId>
+      </offer>
+      <offer id="814808244257" available="true">
+        <name>Серьги с подвеской из стальных дисков разного диаметра</name>
+        <vendor>РЕСУРС</vendor>
+        <url>https://resursstore.com/catalog/earrings/tproduct/851150777-814808244257-sergi-s-podveskoi-iz-stalnih-diskov-razn</url>
+        <price>5700</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://static.tildacdn.com/stor3936-3561-4434-a332-366334313631/2ce01e93993c11bc34c45a829e95dec2.jpg</picture>
+        <picture>https://static.tildacdn.com/stor3438-3632-4230-a261-323366643937/04e9b5f3d7c519478d1d07c78b7218d7.jpg</picture>
+        <picture>https://static.tildacdn.com/stor3861-3736-4433-a536-373939356332/85737430.jpg</picture>
         <description>Украшения для тех, кто выбирает свободу быть собой</description>
         <collectionId>earrings</collectionId>
       </offer>
