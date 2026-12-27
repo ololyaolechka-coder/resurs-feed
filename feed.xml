@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-24 13:24">
+<yml_catalog date="2026-12-27 13:18">
   <shop>
     <name>РЕСУРС</name>
     <company>РЕСУРС</company>
@@ -2021,7 +2021,7 @@
         <collectionId>chains</collectionId>
         <collectionId>for-him</collectionId>
       </offer>
-      <offer id="776033887372" available="true">
+      <offer id="776033887372" available="false">
         <name>Цепь с подвеской из дымчатого кварца</name>
         <vendor>РЕСУРС</vendor>
         <url>https://resursstore.com/catalog/chains/tproduct/851150237-776033887372-tsep-s-podveskoi-iz-dimchatogo-kvartsa</url>
